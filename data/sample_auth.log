@@ -1,0 +1,22 @@
+Dec 29 09:58:12 server sshd[801]: Accepted password for alice from 192.168.1.20 port 40022 ssh2
+Dec 29 10:15:01 server sshd[1234]: Failed password for invalid user admin from 203.0.113.50 port 51234 ssh2
+Dec 29 10:15:03 server sshd[1236]: Failed password for root from 203.0.113.50 port 51236 ssh2
+Dec 29 10:15:05 server sshd[1238]: Failed password for invalid user test from 203.0.113.50 port 51238 ssh2
+Dec 29 10:15:07 server sshd[1240]: Failed password for invalid user oracle from 203.0.113.50 port 51240 ssh2
+Dec 29 10:15:09 server sshd[1242]: Failed password for root from 203.0.113.50 port 51242 ssh2
+Dec 29 10:15:11 server sshd[1244]: Failed password for invalid user user from 203.0.113.50 port 51244 ssh2
+Dec 29 10:15:13 server sshd[1246]: Failed password for root from 203.0.113.50 port 51246 ssh2
+Dec 29 10:15:15 server sshd[1248]: Failed password for invalid user admin from 203.0.113.50 port 51248 ssh2
+Dec 29 10:15:17 server sshd[1250]: Failed password for ubuntu from 203.0.113.50 port 51250 ssh2
+Dec 29 10:15:19 server sshd[1252]: Failed password for ubuntu from 203.0.113.50 port 51252 ssh2
+Dec 29 10:15:21 server sshd[1254]: Accepted password for ubuntu from 203.0.113.50 port 51254 ssh2
+Dec 29 10:42:30 server sshd[1301]: Failed password for invalid user guest from 198.51.100.77 port 60110 ssh2
+Dec 29 10:42:33 server sshd[1303]: Failed password for invalid user guest from 198.51.100.77 port 60112 ssh2
+Dec 29 11:05:44 server sshd[1410]: Failed password for alice from 192.168.1.20 port 40110 ssh2
+Dec 29 11:05:52 server sshd[1412]: Accepted password for alice from 192.168.1.20 port 40112 ssh2
+Dec 29 11:30:02 server sshd[1500]: Failed password for root from 192.0.2.44 port 33300 ssh2
+Dec 29 11:30:05 server sshd[1502]: Failed password for root from 192.0.2.44 port 33302 ssh2
+Dec 29 11:30:08 server sshd[1504]: Failed password for root from 192.0.2.44 port 33304 ssh2
+Dec 29 11:30:11 server sshd[1506]: Failed password for root from 192.0.2.44 port 33306 ssh2
+Dec 29 11:30:14 server sshd[1508]: Failed password for root from 192.0.2.44 port 33308 ssh2
+Dec 29 11:30:17 server sshd[1510]: Failed password for root from 192.0.2.44 port 33310 ssh2
