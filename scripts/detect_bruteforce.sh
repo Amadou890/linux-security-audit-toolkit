@@ -25,7 +25,7 @@ echo
 
 echo "-- Most targeted usernames --"
 grep "Failed password" "$LOG" \
-  | grep -oE 'for (invalid user )?[a-z]+' \
+  | grep -oE 'for (invalid user )?[A-Za-z0-9._-]+' \
   | sed -E 's/for (invalid user )?//' \
   | sort | uniq -c | sort -rn | head -5
 echo
