@@ -1,0 +1,7 @@
+# SYNTHETIC sample: deliberately insecure settings for practice
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords yes
+X11Forwarding yes
+MaxAuthTries 10

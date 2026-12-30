@@ -1,0 +1,7 @@
+# SYNTHETIC sample: hardened settings for practice
+Port 22
+PermitRootLogin no
+PasswordAuthentication no
+PermitEmptyPasswords no
+X11Forwarding no
+MaxAuthTries 3
