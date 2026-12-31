@@ -1,7 +1,7 @@
 # linux-security-audit-toolkit 
 🐧 Linux Security Audit Toolkit
  
-Two Bash scripts that cover two everyday security tasks on Linux: **analyzing SSH authentication logs** and **auditing system hardening settings**. I built them step by step in a GitHub Codespace (Ubuntu 24.04 LTS) as a hands-on way to learn Linux while studying for CompTIA Security+.
+Two Bash scripts that cover two everyday security tasks on Linux: **analyzing SSH authentication logs** and **auditing system hardening settings**. I built them step by step in a GitHub Codespace (Ubuntu 24.04 LTS) as a hands-on way to showcase and my Linux skills.
  
 > **Scope note:** A Codespace is a development container, not a full server. It has no live firewall or running SSH service to harden, so this project focuses on log analysis and configuration auditing. The sample log and SSH configs in `data/` are **synthetic** (made-up practice data using documentation-range IP addresses), not real incidents.
  
@@ -118,3 +118,5 @@ Least privilege and the file permission model (chmod, umask, sticky bit), SSH ha
  
 Bash, GNU coreutils (`grep`, `awk`, `sed`, `sort`, `uniq`, `find`), GitHub Codespaces, Git.
  
+
+[def]: screenshots/audit-good.png
